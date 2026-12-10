@@ -1,8 +1,8 @@
 {
-	"apk_version": "1.8",
+	"apk_version": "1.9",
 	"patch_version": 1,
-	"pck_url": "https://github.com/muxor755/la-loba-releases/releases/download/1.8.1/patch_1.8.1.pck"
-	"size_bytes": 0,
+	"pck_url": "https://github.com/muxor755/la-loba-releases/releases/download/1.9.1/patch_1.9.1.pck"
+	"size_bytes": 11272364,
 	"sha256": "",
-	"notes": "Parche 1.8.1: Sala de Juegos, flecha de turno de bots, mazo iluminado al robar, 20 avatares 3D animados, cartas HD 2:3, escala de HUD, iconos vectoriales y efectos 2D reales."
+	"notes": "Parche 1.9.1: Optimización de gráficos, mejoras visuales y botón de Feedback."
 }
