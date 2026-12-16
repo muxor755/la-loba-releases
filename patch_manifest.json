@@ -1,7 +1,7 @@
 {
-	"apk_version": "2.0",
-	"patch_version": 1,
-	"pck_url": "https://github.com/muxor755/la-loba-releases/releases/download/2.0.1/patch_2.0.1.pck",
-	"size_bytes": 14811772,
-	"sha256": "",
+  "apk_version": "2.0",
+  "patch_version": 0,
+  "pck_url": "https://github.com/muxor755/la-loba-releases/releases/download/2.0/LaLoba.apk",
+  "size_bytes": 41257688,
+  "sha256": "0436ee027847506502d68026bfca5ead23bcac01883e5e4257db5acd91645f38"
 }
